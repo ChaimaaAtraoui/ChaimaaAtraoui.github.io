@@ -33,3 +33,34 @@ input:-webkit-autofill:focus {
 .katex-display {
   overflow: auto hidden;
 }
+
+/* Make collapsible <details> sections obviously clickable */
+.prose details {
+  @apply my-3 rounded-lg border border-gray-200 px-4 py-3 transition-colors dark:border-gray-700;
+}
+.prose details:hover {
+  @apply border-teal-500/60;
+}
+.prose details > summary {
+  @apply flex cursor-pointer list-none items-center gap-3;
+}
+.prose details > summary::-webkit-details-marker {
+  display: none;
+}
+.prose details > summary::before {
+  content: '▸';
+  @apply text-teal-500 transition-transform;
+}
+.prose details[open] > summary::before {
+  transform: rotate(90deg);
+}
+.prose details > summary::after {
+  content: 'Click to expand';
+  @apply ml-auto shrink-0 rounded-full border border-gray-300 px-2.5 py-0.5 text-xs font-normal text-gray-400 dark:border-gray-600;
+}
+.prose details[open] > summary::after {
+  content: 'Click to collapse';
+}
+.prose details[open] > summary {
+  @apply mb-2 border-b border-gray-200 pb-2 dark:border-gray-700;
+}

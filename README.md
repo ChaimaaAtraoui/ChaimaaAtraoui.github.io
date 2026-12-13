@@ -1,4 +1,4 @@
-<samp><a href="https://shaimaatraoui.me" target="_blank" rel="noopener noreferrer">shaimaatraoui.me</a></samp>
+<samp><a href="https://www.chaimaatraoui.com" target="_blank" rel="noopener noreferrer">chaimaatraoui.com</a></samp>
 
 personal blog and portfolio.
 

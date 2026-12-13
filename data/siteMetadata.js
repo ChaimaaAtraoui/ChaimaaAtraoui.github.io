@@ -1,12 +1,13 @@
 /** @type {import("pliny/config").PlinyConfig } */
 const siteMetadata = {
-  title: 'Shaima Atraoui',
-  author: 'Shaimaa Atraoui',
-  headerTitle: 'Shaima Atraoui',
-  description: 'Persona blog & portfolio',
+  title: 'Chaimaa Atraoui | AI Engineer & Consultant',
+  author: 'Chaimaa Atraoui',
+  headerTitle: 'Chaimaa Atraoui',
+  description:
+    'AI engineer and consultant (machine learning, data science). PhD candidate working on AI for predictive maintenance in Industry 4.0.',
   language: 'en-us',
   theme: 'system', // system, dark or light
-  siteUrl: 'https://shaimaatraoui.me',
+  siteUrl: 'https://www.chaimaatraoui.com',
   siteRepo: 'https://github.com/shemashi/blog.git',
   siteLogo: '/static/images/logo.png',
   // mastodon: 'https://mastodon.social/@mastodonuser',
